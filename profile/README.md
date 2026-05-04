@@ -1,8 +1,14 @@
 # MartiniArt
 
-Martini is the canvas for AI video creation, built for social media creators, filmmakers, and small creative teams who produce content at scale.
+Martini is an AI video creation canvas for social media creators, filmmakers, and small creative teams who produce content at scale.
 
 Unlike single-prompt AI video tools that generate one clip at a time, Martini provides an infinite canvas where creators build entire production workflows visually, connecting models, edits, and variations in one place.
+
+## Official Links
+
+- Website: https://martini.art
+- Crunchbase: https://www.crunchbase.com/organization/martiniart
+- GitHub: https://github.com/MartiniArt
 
 ## Recipe Workflows
 
@@ -27,7 +33,7 @@ Core product areas include:
 
 This GitHub organization hosts MartiniArt's public technical resources, examples, templates, and open materials for AI video workflows.
 
-Future repositories may include:
+Public repositories may include:
 
 - AI video workflow examples
 - Prompt and Recipe templates
@@ -35,11 +41,10 @@ Future repositories may include:
 - Integration examples
 - Open benchmarks and research notes
 
-## Links
+## For Developers And Creators
 
-- Website: https://martini.art
-- Crunchbase: https://www.crunchbase.com/organization/martiniart
+MartiniArt's public technical materials are focused on practical creative production: repeatable AI video workflows, reusable prompt patterns, model comparison notes, and examples that help creators move from one-off generation to scalable content systems.
 
-## Search Topics
+## Topics
 
-AI video generator for social media, AI video tool for content creators, AI filmmaking software, Instagram video AI, TikTok video generator, YouTube AI video, Sora alternative, Runway alternative, AI video workflow, AI canvas for creators.
+AI video generation, AI filmmaking, creator tools, social media video, TikTok video generation, Instagram video AI, YouTube AI video, Sora alternatives, Runway alternatives, AI video workflows, visual AI production, infinite canvas for creators.
